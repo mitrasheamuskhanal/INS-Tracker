@@ -6,9 +6,9 @@ sites:
   - name: Main-Server
     url: $MAIN_SERVER
     icon: /logo/main.png
-  - name: Windows-Server
-    url: $WINDOWS_SERVER
-    icon: /logo/windows.png
+  # - name: Windows-Server
+  #   url: $WINDOWS_SERVER
+  #   icon: /logo/windows.png
   - name: Storage-Server
     url: $STORAGE_SERVER
     icon: /logo/storage.png
@@ -18,8 +18,8 @@ sites:
   - name: Syscserver
     url: $SYSCSERVER
     icon: /logo/sysc.png
-  - name: Vividcraft
-    url: https://vividcraft.com.au
+  # - name: Vividcraft
+  #   url: https://vividcraft.com.au
   - name: JP-NODE1
     url: https://jp-os.mitramanikhanal.com.np
   - name: NP-NODE1
