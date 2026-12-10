@@ -1,7 +1,7 @@
 url: $FILE_SERVER
-status: down
-code: 530
-responseTime: 47
-lastUpdated: 2026-12-09T07:31:29.811Z
+status: up
+code: 200
+responseTime: 735
+lastUpdated: 2026-12-10T02:49:36.405Z
 startTime: 2024-09-08T07:23:50.088Z
 generator: Upptime <https://github.com/upptime/upptime>
