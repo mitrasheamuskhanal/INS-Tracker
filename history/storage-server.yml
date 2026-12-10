@@ -1,7 +1,7 @@
 url: $STORAGE_SERVER
-status: down
-code: 530
-responseTime: 61
-lastUpdated: 2026-12-09T07:31:17.590Z
+status: up
+code: 200
+responseTime: 1247
+lastUpdated: 2026-12-10T02:49:32.845Z
 startTime: 2024-09-08T06:58:01.989Z
 generator: Upptime <https://github.com/upptime/upptime>
