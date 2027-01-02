@@ -1,7 +1,7 @@
 url: $SYSCSERVER
-status: down
-code: 530
-responseTime: 40
-lastUpdated: 2027-01-02T07:24:28.633Z
+status: up
+code: 200
+responseTime: 1317
+lastUpdated: 2027-01-02T14:41:59.523Z
 startTime: 2024-09-08T08:58:21.971Z
 generator: Upptime <https://github.com/upptime/upptime>
